@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚡ QUIZ BUZZE
+# ⚡ QUIZ BUZZER
 
 ### *The Ultimate 2-Device Head-to-Head Trivia Arena*
 
